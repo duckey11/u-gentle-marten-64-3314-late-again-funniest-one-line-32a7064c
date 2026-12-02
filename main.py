@@ -1,6 +1,6 @@
 import os
 
-EXCUSE = "Sorry I'm late, the elevator stopped between floors and the only other passenger was a magician who did card tricks until it moved again."
+EXCUSE = "Sorry I'm late, the elevator stopped between floors and the only other passenger was a mime who did card tricks until it moved again."
 
 
 def main():
